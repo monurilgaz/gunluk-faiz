@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T01:48:36.343Z",
+  "lastUpdated": "2026-12-03T06:44:52.016Z",
   "defaultWithholdingRate": 17.5,
   "banks": [
     {
@@ -123,9 +123,15 @@
         },
         {
           "min": 15000001,
-          "max": null,
+          "max": 250000000,
           "annualRate": 40,
           "nib": 2500000
+        },
+        {
+          "min": 250000001,
+          "max": null,
+          "annualRate": 40,
+          "nib": 25000000
         }
       ]
     },
@@ -1054,67 +1060,67 @@
         {
           "min": 5000,
           "max": 49999,
-          "annualRate": 41.5,
+          "annualRate": 42,
           "nib": 5000
         },
         {
           "min": 50000,
           "max": 99999,
-          "annualRate": 41.5,
+          "annualRate": 42,
           "nib": 12000
         },
         {
           "min": 100000,
           "max": 249999,
-          "annualRate": 41.5,
+          "annualRate": 42,
           "nib": 25000
         },
         {
           "min": 250000,
           "max": 499999,
-          "annualRate": 41.5,
+          "annualRate": 42,
           "nib": 47500
         },
         {
           "min": 500000,
           "max": 999999,
-          "annualRate": 41.5,
+          "annualRate": 42,
           "nib": 95000
         },
         {
           "min": 1000000,
           "max": 2999999,
-          "annualRate": 41.5,
+          "annualRate": 42,
           "nib": 250000
         },
         {
           "min": 3000000,
           "max": 4999999,
-          "annualRate": 41.5,
+          "annualRate": 42,
           "nib": 450000
         },
         {
           "min": 5000000,
           "max": 7499999,
-          "annualRate": 41.5,
+          "annualRate": 42,
           "nib": 700000
         },
         {
           "min": 7500000,
           "max": 9999999,
-          "annualRate": 41.5,
+          "annualRate": 42,
           "nib": 1000000
         },
         {
           "min": 10000000,
           "max": 14999999,
-          "annualRate": 41.5,
+          "annualRate": 42,
           "nib": 1500000
         },
         {
           "min": 15000000,
           "max": 19999999,
-          "annualRate": 41.5,
+          "annualRate": 42,
           "nib": 2200000
         }
       ]
@@ -1417,25 +1423,25 @@
         {
           "min": 0,
           "max": 150000,
-          "annualRate": 28.5,
+          "annualRate": 29,
           "nib": 0
         },
         {
           "min": 150000,
           "max": 750000,
-          "annualRate": 31.5,
+          "annualRate": 32,
           "nib": 0
         },
         {
           "min": 750000,
           "max": 1500000,
-          "annualRate": 33,
+          "annualRate": 33.5,
           "nib": 0
         },
         {
           "min": 1500000,
           "max": null,
-          "annualRate": 34,
+          "annualRate": 34.5,
           "nib": 0
         }
       ]
