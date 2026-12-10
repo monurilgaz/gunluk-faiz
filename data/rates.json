@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:21:09.370Z",
+  "lastUpdated": "2026-12-10T22:15:14.351Z",
   "defaultWithholdingRate": 17.5,
   "banks": [
     {
@@ -1289,55 +1289,55 @@
         {
           "min": 10000,
           "max": 49999,
-          "annualRate": 40.25,
+          "annualRate": 40.5,
           "nib": 5000
         },
         {
           "min": 50000,
           "max": 99999,
-          "annualRate": 40.25,
+          "annualRate": 40.5,
           "nib": 10000
         },
         {
           "min": 100000,
           "max": 249999,
-          "annualRate": 40.25,
+          "annualRate": 40.5,
           "nib": 20000
         },
         {
           "min": 250000,
           "max": 499999,
-          "annualRate": 40.25,
+          "annualRate": 40.5,
           "nib": 40000
         },
         {
           "min": 500000,
           "max": 999999,
-          "annualRate": 40.25,
+          "annualRate": 40.5,
           "nib": 75000
         },
         {
           "min": 1000000,
           "max": 1999999,
-          "annualRate": 40.25,
+          "annualRate": 40.5,
           "nib": 150000
         },
         {
           "min": 2000000,
           "max": 2999999,
-          "annualRate": 40.25,
+          "annualRate": 40.5,
           "nib": 250000
         },
         {
           "min": 3000000,
           "max": 4999000,
-          "annualRate": 40.25,
+          "annualRate": 40.5,
           "nib": 400000
         },
         {
           "min": 5000000,
           "max": 10000000,
-          "annualRate": 40.25,
+          "annualRate": 40.5,
           "nib": 700000
         }
       ]
