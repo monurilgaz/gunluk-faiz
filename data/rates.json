@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T16:00:52.608Z",
+  "lastUpdated": "2026-12-29T14:49:03.223Z",
   "defaultWithholdingRate": 17.5,
   "banks": [
     {
@@ -1038,13 +1038,13 @@
         {
           "min": 10000000,
           "max": 19999999,
-          "annualRate": 27,
+          "annualRate": 27.25,
           "nib": 1250000
         },
         {
           "min": 20000000,
           "max": null,
-          "annualRate": 27,
+          "annualRate": 27.25,
           "nib": 2000000
         }
       ]
